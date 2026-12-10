@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.png" alt="The Meditating Surgeon: developer and founder of The Spiritual Agency" width="100%"></p>
+<p align="center"><img src="assets/banner.png" alt="MeditatingSurgeon: developer and founder of The Spiritual Agency" width="100%"></p>
 
 I am Vikas, a self-taught developer and the founder of [The Spiritual Agency](https://spiritual.agency), a not-for-profit digital agency and hosting provider for meditation and spiritual teachers. I build the platforms the agency runs on, mostly in TypeScript and PHP.
 
