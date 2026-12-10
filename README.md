@@ -8,21 +8,21 @@ Most of my work lives in private repositories, so the contribution graph below t
 
 <p align="center">
 <img src="assets/nonduality-online.png" alt="Nonduality Online: a members' network for sharing the world's wisdom traditions" width="49%">
-<a href="https://shruti.app"><img src="assets/shruti.png" alt="Shruti: describe a mood and get a full music track" width="49%"></a>
+<a href="https://shruti.app"><img src="assets/shruti.png" alt="Shruti: music generation" width="49%"></a>
 </p>
 <p align="center">
 <a href="https://cloudashram.io"><img src="assets/cloudashram.png" alt="Cloudashram: WordPress websites for teachers, in the cloud" width="49%"></a>
 <a href="https://meditation.directory"><img src="assets/meditation-directory.png" alt="Meditation Directory: a global directory of meditation and spiritual teachers" width="49%"></a>
 </p>
 <p align="center">
-<a href="https://spiritwp.com"><img src="assets/spiritwp.png" alt="SpiritWP: managed WordPress as a service" width="49%"></a>
+<a href="https://spiritwp.com"><img src="assets/spiritwp.png" alt="SpiritWP: WordPress Multisite as a service" width="49%"></a>
 <a href="https://pandey.healthcare"><img src="assets/pandey-healthcare.png" alt="Pandey Healthcare: a meditation teaching practice site" width="49%"></a>
 </p>
 <p align="center"><img src="assets/more.png" alt="Many more coming soon" width="100%"></p>
 
 ## What I work with
 
-TypeScript, PHP, Cloudflare Workers (Hono, D1, KV), WordPress, Docker, and the Model Context Protocol. My MCP server for the Enhance hosting panel, [enhance-mcp](https://github.com/meditatingsurgeon/enhance-mcp), is public.
+TypeScript, PHP, WordPress, Docker, and the Model Context Protocol. My MCP server for the Enhance hosting panel, [enhance-mcp](https://github.com/meditatingsurgeon/enhance-mcp), is public.
 
 ## Elsewhere
 
